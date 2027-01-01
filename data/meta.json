@@ -1,9 +1,9 @@
 {
- "market_fetched": "2027-01-01T02:44:15+00:00",
+ "market_fetched": "2027-01-01T14:22:32+00:00",
  "market_errors": [],
  "market_missing": [],
  "sample": false,
- "macro_fetched": "2027-01-01T01:35:39+00:00",
+ "macro_fetched": "2027-01-01T14:23:01+00:00",
  "macro_errors": [],
- "built": "2027-01-01T02:44:18+00:00"
+ "built": "2027-01-01T14:23:05+00:00"
 }
